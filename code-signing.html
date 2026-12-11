@@ -51,7 +51,7 @@
       <div class="wrap">
         <p class="eyebrow">Trust</p>
         <h1>Code signing policy</h1>
-        <p class="meta legal">Last updated: November 13, 2026</p>
+        <p class="meta legal">Last updated: December 10, 2026</p>
       </div>
     </section>
 
@@ -62,7 +62,7 @@
 
           <h2>What gets signed</h2>
           <ul>
-            <li><strong>Windows installer</strong> (<code>Printventory-Setup-&lt;version&gt;.exe</code>): built from the public source code on <a href="https://gitlab.com/techjeeperdesigns/printventory" target="_blank" rel="noopener noreferrer">GitLab.com CI</a>, a mirror of the <a href="https://github.com/TechJeeper/Printventory" target="_blank" rel="noopener noreferrer">GitHub repository</a>, then signed through SignPath. Only builds produced by that pipeline from Printventory's own source are submitted for signing.</li>
+            <li><strong>Windows installer</strong> (<code>Printventory-Setup-&lt;version&gt;.exe</code>): built from the public source code in the <a href="https://github.com/TechJeeper/Printventory" target="_blank" rel="noopener noreferrer">GitHub repository</a> by <a href="https://github.com/TechJeeper/Printventory/blob/main/.github/workflows/sign-desktop.yml" target="_blank" rel="noopener noreferrer">GitHub Actions</a>, then signed through SignPath. Only builds produced by that workflow from Printventory's own source are submitted for signing.</li>
             <li><strong>Microsoft Store</strong> builds are signed by Microsoft as part of Store distribution.</li>
             <li><strong>macOS, Linux and Docker</strong> builds are not covered by this signing program yet.</li>
           </ul>
