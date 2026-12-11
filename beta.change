@@ -1,3 +1,13 @@
+3.0.4
+Tags match regardless of case; renaming a tag to a different case merges them (#132)
+Detailed grid no longer clips the first card (#126)
+List view scrolls all the way to the last rows (#127)
+Multi-edit refreshes cards so designer/license changes show immediately (#128)
+Saved searches restore designer and dropdown filters; names show in tooltips (#135)
+Rescans no longer fail with "Worker stopped with exit code 1"
+Sidebar header shrinks on scroll and shows library counts; refreshed theme styling
+Windows installer is now built and signed via GitHub Actions + SignPath
+
 3.0.3
 Collections & saved searches
 Manual collections/projects: name groups, add models from the grid or multi-edit, filter by collection, and manage covers.
@@ -28,4 +38,3 @@ Multi-edit no longer leaves the sidebar stuck on filters (Docker/browser and mob
 Docker image includes required server modules; bridge exposes sliced-file/collections APIs; tag edits refresh cards.
 Clearer error when STL Home / scan directory is missing.
 Thumbnail color presets + custom picker; MCP/server scan crash fix.
-
