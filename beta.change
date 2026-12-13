@@ -1,3 +1,13 @@
+3.0.5
+RAR and 7z archives: models inside .rar (RAR4/RAR5, solid and split) and .7z files are scanned, previewed and extracted like zips
+Copy Tags / Paste Tags in the right-click menu
+Notes on parent model groups
+Library import restores printers, maintenance, parts, slicers and print history
+Deleting a print event gives back its filament grams
+Faster loading for large libraries and 3MF files
+UI polish: one-line details path, aligned filters, settings and cards, no doubled sidebar header
+New installs start with the Low Contrast theme
+
 3.0.4
 Tags match regardless of case; renaming a tag to a different case merges them (#132)
 Detailed grid no longer clips the first card (#126)
