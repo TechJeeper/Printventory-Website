@@ -1,0 +1,3 @@
+# Jekyll skips dot-folders by default; keep domain verification files.
+include:
+  - .well-known
