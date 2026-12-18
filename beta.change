@@ -1,3 +1,8 @@
+3.0.6
+Layerling (.lyl) projects now show real previews instead of the "corrupted" thumbnail: Layerling meshes, imported STLs and basic shapes, placed and coloured as in Layerling
+Layerling files with nothing drawable are no longer retried on every thumbnail pass
+MCP update_model no longer clears a model's tags when tags are not sent (#136)
+
 3.0.5
 RAR and 7z archives: models inside .rar (RAR4/RAR5, solid and split) and .7z files are scanned, previewed and extracted like zips
 Copy Tags / Paste Tags in the right-click menu
