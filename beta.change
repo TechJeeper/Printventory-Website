@@ -1,3 +1,8 @@
+3.0.7
+Updated every library with a known vulnerability, including the 3MF XML parser and unzip code
+Moved from Electron 43 to Electron 45, which keeps receiving security fixes
+SQLite now ships prebuilt for each platform; the Linux AppImage also runs on Ubuntu 22.04 and Debian 12
+
 3.0.6
 Layerling (.lyl) projects now show real previews instead of the "corrupted" thumbnail: Layerling meshes, imported STLs and basic shapes, placed and coloured as in Layerling
 Layerling files with nothing drawable are no longer retried on every thumbnail pass
