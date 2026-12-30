@@ -1,3 +1,11 @@
+3.0.8
+Compact Database in Backup/Restore gives unused space in the database file back to your drive, after a verified backup (#140)
+Print Queue: toolbar button, plus the Tools menu and mobile tools in server mode
+Print Queue shows multi-part projects as one card with a thumbnail and progress; drag it to move every part, with Undo
+Print Queue CSV export has a project column and lists every part of a project
+Searching after opening a saved search no longer changes the saved search (#146)
+Docker and server mode start again on x64 CPUs without AVX2 (#144)
+
 3.0.7
 Updated every library with a known vulnerability, including the 3MF XML parser and unzip code
 Moved from Electron 43 to Electron 45, which keeps receiving security fixes
