@@ -1,3 +1,11 @@
+3.0.9
+Scanning a folder inside one you already scanned (or inside STL Home) no longer lists it a second time at the top of the Folders view
+The Folders view no longer shows an extra "/" entry on macOS, Linux and Docker
+New: Server and Docker mode can require a password or API token. It is off by default; set it in Settings → Password & API Token or with PRINTVENTORY_PASSWORD
+macOS no longer shows the Background Activity alert on every launch when scheduled backups are on
+macOS no longer asks for access to Documents at launch
+Security: other websites can no longer open a WebSocket to Printventory. Behind a reverse proxy, forward the Host header or set PRINTVENTORY_ALLOWED_ORIGINS
+
 3.0.8
 Compact Database in Backup/Restore gives unused space in the database file back to your drive, after a verified backup (#140)
 Print Queue: toolbar button, plus the Tools menu and mobile tools in server mode
